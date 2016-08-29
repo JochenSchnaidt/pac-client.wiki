@@ -1,4 +1,4 @@
-A very good explanation how to setup the Angular 2 environment can be found here [https://angular.io/docs/ts/latest/quickstart.html].
+A very good explanation how to setup the Angular 2 development environment can be found here [https://angular.io/docs/ts/latest/quickstart.html].
 
 In brief there must be executed only a few steps.
 
