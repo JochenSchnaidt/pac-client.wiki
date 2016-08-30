@@ -9,7 +9,7 @@ For the ease of usage, define the path to the Node.js binaries/executables in th
 `git clone https://github.com/JochenSchnaidt/pac-client.git`
 
 ### Initialize npm
-Initialise npm by typing   
+Initialize npm by typing   
 `npm install`  
 in the client's source folder
 
