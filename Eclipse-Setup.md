@@ -14,7 +14,7 @@ Version: Neon Release (4.6.0)
 The application is an Angular 2 project based on Typescript and can be imported via Eclipse General Import.
 * First create a new project. Therefore click right on the Project Explorer and choose "New Project / General / Project"  
    ![New general project](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/client_import_1.png)
-* An empty project will be shown in the Project Explorer. Select the project click right on the Project Explorer and choose "Import" navigate to "General/ File System"
+* An empty project will be shown in the Project Explorer. Select the project click right on the Project Explorer and choose "Import" navigate to "General / File System"
 * Navigate to the git repository folder and add it as "Root Directory". Push "Finish"   
    ![Import project](https://github.com/JochenSchnaidt/pac-tools/blob/master/documentation/client_import_2.png)
 * The imported project is shown as followed in Eclipse  
