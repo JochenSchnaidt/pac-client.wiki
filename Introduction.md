@@ -11,4 +11,4 @@ The application requires a running instance of the [pac-server](https://github.c
 ## Content
 [1. Setup environment](https://github.com/JochenSchnaidt/pac-client/wiki/Setup-environment)  
 [2. Eclipse Setup] (https://github.com/JochenSchnaidt/pac-client/wiki/Eclipse-Setup)  
-[4. Start the application] (https://github.com/JochenSchnaidt/pac-client/wiki/Start-the-application) 
+[3. Start the application] (https://github.com/JochenSchnaidt/pac-client/wiki/Start-the-application) 
